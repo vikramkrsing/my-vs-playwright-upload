@@ -1,0 +1,21 @@
+{
+  "name": "vikramplaywrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @web",
+    "APITests" : "npx playwright test --grep @API",
+    "safariNewConfig" : "npx playwright test --config= playwright.config1.js --projects=safari"
+  }, 
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0"
+  }
+}
