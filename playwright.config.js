@@ -1,13 +1,14 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
 import { workers } from 'node:cluster';
+import { clear } from 'node:console';
 
 /**
  * @see https://playwright.dev/docs/test-configuration
  */
 const config = ({ 
   testDir: './tests',
-  testMatch: '*.spec.js',
+  testMatch: '**/*.spec.{js,ts}',
   retries: 1,
   //workers:3,
 
@@ -23,7 +24,7 @@ const config = ({
     actionTimeout: 10 * 1000,
     navigationTimeout: 30 * 1000,
     browserName : 'chromium',
-    headless : true,
+    headless : false,
     screenshot : 'on',
     trace: 'retain-on-failure', //off, on
     

@@ -1,5 +1,6 @@
-class APiUtils
+ class APiUtils
 {
+
 
     constructor(apiContext,loginPayLoad)
     {
@@ -22,7 +23,7 @@ class APiUtils
     }
 
     async createOrder(orderPayLoad) {
-    let response = {};
+    let response = {token:String,orderId : String};
 
     response.token = await this.getToken();
 
