@@ -14,6 +14,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "allure-playwright": "^3.16.0",
